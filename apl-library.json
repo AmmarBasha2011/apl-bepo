@@ -1,20 +1,20 @@
 {
-  "name": "bepo",
-  "package": "bepo",
-  "version": "1.0.0",
-  "title": "مكتبة bepo — مكتبة bepo للغة APL للغة APL",
-  "description": "مكتبة bepo للغة APL. كلمات عربية للغة APL تلف حزمة bepo.",
-  "entry": "bepo_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "bepo"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "bepo"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-bepo"
+ "name": "bepo",
+ "package": "bepo",
+ "version": "1.0.0",
+ "title": "مكتبة bepo للغة APL",
+ "description": "مكتبة bepo للغة APL. كلمات عربية للغة APL تلف حزمة bepo.",
+ "entry": "bepo_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "bepo"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "bepo"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-bepo"
 }
