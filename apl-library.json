@@ -3,7 +3,7 @@
  "package": "bepo",
  "version": "1.0.0",
  "title": "مكتبة bepo للغة APL",
- "description": "مكتبة bepo للغة APL. كلمات عربية للغة APL تلف حزمة bepo.",
+ "description": "كشف طلبات السحب المكررة في مستودعات GitHub بأسماء عربية: البصمات وإيجاد التكرارات.",
  "entry": "bepo_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
